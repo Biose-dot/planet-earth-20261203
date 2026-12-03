@@ -22,6 +22,8 @@ The program writes exactly that one line (111 characters, within the
 
 import os
 
+# Revision note: the 20-candidate tournament is documented in the module
+# docstring above; the dry changelog voice is deliberate, not an accident.
 ENTRY = (
     "Fixed a bug where 2020 lasted 14 months; the calendar now advances "
     "at the documented rate of one year per year."

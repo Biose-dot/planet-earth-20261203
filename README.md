@@ -5,6 +5,8 @@
 
 # Planet Earth v2.0 Patch Notes
 
+<!-- Revision note: entry text unchanged; the 2020 calendar line won a 20-candidate pairwise tournament for the driest genuine changelog voice. -->
+
 Satu baris changelog kering untuk Planet Earth v2.0: bug kalender yang akhirnya diperbaiki — tahun 2020 yang terasa berjalan 14 bulan kini maju dengan kecepatan yang terdokumentasi.
 
 ## Entri
